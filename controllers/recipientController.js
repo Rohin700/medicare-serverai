@@ -1,7 +1,4 @@
-/*
-    My personal Gemini API key : AIzaSyCt70Q3zgxF-jE9jpJ-tKOZ9L4N6NeCoas
-    Do Not share it with anyone
-*/ 
+ 
 var path = require("path");
 var cloudinary = require("cloudinary").v2;
 var recipientDetailsCollectionObjref = require("../models/recipientModel")
